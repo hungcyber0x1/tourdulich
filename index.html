@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="stylesheet" href="./assets/responsive.css">
+    <link rel="stylesheet" href="./assets/icon/themify-icons/themify-icons.css">
+    <title>Du lịch Việt Nam</title>
+</head>
+<body>
+    <div class="header">
+        <div class="header-logo">
+            <img src="./assets/img/logo.png" alt="" class="header-logo__item">
+        </div>
+        <div class="header-nav">
+            <ul class="header_list">
+                <li class="header-item">
+                    <a href="" class="header-link">HOME</a>
+                </li>
+                <li class="header-item">
+                    <a href="#hot_location" class="header-link">HOT LOCATION</a>
+                </li>
+                <li class="header-item">
+                    <a href="#rating-section" class="header-link">RATING</a>
+                </li>
+                <li class="header-item">
+                    <a href="tour.html" class="header-link">ALL TOUR</a>
+                </li>
+                <li class="header-item">
+                    <a href="#about" class="header-link">ABOUT</a>
+                </li>
+            </ul>
+        </div>
+        <div class="header-right">
+            <ul class="header-right_list">
+                <li class="header-right_item">
+                    <a href="" class="header-right_link">
+                        <i class="ti-location-pin header-right__icon1"></i>
+                        Chọn điểm xuất phát
+                    </a>
+                </li>
+                <div class="border-solid"></div>
+                <li class="header-right_item">
+                    <a class="header-right_link" href="login.html">
+                        <i class="ti-arrow-circle-right header-right__icon2"></i>
+                        Đăng nhập
+                    </a>
+                </li>
+            </ul>
+        
+        </div>
+    </div>
+    <div class="content">
+        <div class="banner">
+            <button class="prevBanner" onclick="moveBanner(-1)">&#10094;</button>
+        
+            <div class="banner-wrapper">
+                <div class="banner-container" style="background-image: url('./assets/banner/banner1.jpeg');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">TOUR MIỀN TÂY</h1>
+                        <p class="banner-race">Tiền Giang - Mỹ Tho - Bến Tre </p>
+                        <h3 class="banner-price">Giá : 2.800.000</h3>
+                        <a href="" class="banner-btn">Đặt ngay</a>
+                    </div>
+                </div>
+                <div class="banner-container" style="background-image: url('./assets/banner/banner2.jpeg');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">TOUR MIỀN TÂY</h1>
+                        <p class="banner-race">Tiền Giang - Mỹ Tho - Bến Tre </p>
+                        <h3 class="banner-price">Giá : 2.800.000</h3>
+                        <a href="" class="banner-btn">Đặt ngay</a>
+                    </div>
+                </div>
+                <div class="banner-container" style="background-image: url('./assets/banner/banner3.jpeg');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">TOUR MIỀN TÂY</h1>
+                        <p class="banner-race">Tiền Giang - Mỹ Tho - Bến Tre </p>
+                        <h3 class="banner-price">Giá : 2.800.000</h3>
+                        <a href="" class="banner-btn">Đặt ngay</a>
+                    </div>
+                </div>
+            </div>
+        
+            <button class="nextBanner" onclick="moveBanner(1)">&#10095;</button>
+        </div>
+        
+        <!-- hot in month -->
+         <!-- Container chính của slideshow -->
+            <div class="slideshow-container_month">
+                <h3 class="title_hotInMonth">Địa điểm HOT trong tháng</h3>
+    <!-- Phần chứa tất cả các slide -->
+    <div class="slides_month">
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://images.pexels.com/photos/1367192/pexels-photo-1367192.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <h3 class="slide_month-name">TOUR PHÚ QUỐC</h3>
+                <p class="slide_month-price">2.500.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://vcdn1-dulich.vnecdn.net/2022/06/03/cau-vang-jpeg-mobile-4171-1654247848.jpg?w=0&h=0&q=100&dpr=1&fit=crop&s=xrjEn1shZLiHomFix1sHNQ');">
+                <h3 class="slide_month-name">TOUR ĐÀ NẴNG</h3>
+                <p class="slide_month-price">3.200.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('data:image/jpeg;base64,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');">
+                <h3 class="slide_month-name">TOUR HÀ NỘI</h3>
+                <p class="slide_month-price">2.800.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://images.pexels.com/photos/460229/pexels-photo-460229.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <h3 class="slide_month-name">TOUR HUẾ</h3>
+                <p class="slide_month-price">2.900.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://t.ex-cdn.com/crystalbaycard.vn/768w/files/news/2024/09/16/anh-1-5-171037.jpg');">
+                <h3 class="slide_month-name">TOUR ĐÀ LẠT</h3>
+                <p class="slide_month-price">1.800.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <h3 class="slide_month-name">TOUR NHA TRANG</h3>
+                <p class="slide_month-price">2.300.000Đ</p>
+               路<a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://images.pexels.com/photos/1285625/pexels-photo-1285625.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <h3 class="slide_month-name">TOUR SAPA</h3>
+                <p class="slide_month-price">3.500.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+        <div class="slide_month">
+            <div class="slide_month-content"
+             style="background-image: url('https://images.pexels.com/photos/1483053/pexels-photo-1483053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');">
+                <h3 class="slide_month-name">TOUR CẦN THƠ</h3>
+                <p class="slide_month-price">1.500.000Đ</p>
+                <a href="payment.html" class="slide_month-btn">Đặt ngay</a>
+            </div>
+        </div>
+    </div>
+    <!-- Nút chuyển sang slide trước -->
+                     <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+    <!-- Nút chuyển sang slide tiếp theo -->
+                    <button class="next" onclick="moveSlide(1)">&#10095;</button>
+            </div>  
+         <!-- end hot in month -->
+        <!-- rating -->
+        <section id="rating-section">
+            <h2 class="rating-title">ĐÁNH GIÁ TỪ KHÁCH HÀNG</h2>
+            <div class="rating-container">
+                <div class="rating-wrapper">
+                    <!-- Card 1 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1679500354860-fcdd0265b077?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Adam Jonson">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Adam Jonson</h3>
+                            <p class="rating-role">Developer</p>
+                            <p class="rating-comment">
+                                Tour miền Tây thật sự tuyệt vời! Hướng dẫn viên rất nhiệt tình, cảnh đẹp và đồ ăn ngon. Tôi rất hài lòng với chuyến đi này.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://images.unsplash.com/photo-1603698819488-03c6e857d280?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Linda Larson">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Linda Larson</h3>
+                            <p class="rating-role">Manager</p>
+                            <p class="rating-comment">
+                                Chuyến đi rất đáng nhớ! Tôi thích cách tổ chức chuyên nghiệp và các hoạt động thú vị. Sẽ quay lại vào lần sau!
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1678916732512-85e50424572a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Marry Hudson">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Marry Hudson</h3>
+                            <p class="rating-role">Designer</p>
+                            <p class="rating-comment">
+                                Tôi rất ấn tượng với dịch vụ của YHU Travel. Tour được sắp xếp hợp lý, không gian thoải mái và mọi người rất thân thiện.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://images.unsplash.com/photo-1618779976098-e22368f74553?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" alt="John Smith">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">John Smith</h3>
+                            <p class="rating-role">Teacher</p>
+                            <p class="rating-comment">
+                                Tour rất vui và ý nghĩa! Tôi đã có cơ hội khám phá văn hóa miền Tây, mọi thứ đều được chuẩn bị chu đáo.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://images.unsplash.com/photo-1701759164397-d49e71987ab5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dXNlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Emily Brown">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Emily Brown</h3>
+                            <p class="rating-role">Photographer</p>
+                            <p class="rating-comment">
+                                Cảnh đẹp mê hồn, tôi đã chụp được rất nhiều bức ảnh đẹp. Cảm ơn YHU Travel đã tổ chức chuyến đi tuyệt vời này!
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://images.unsplash.com/photo-1574232877776-2024ccf7c09e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHVzZXJ8ZW58MHx8MHx8fDA%3D" alt="Michael Lee">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Michael Lee</h3>
+                            <p class="rating-role">Engineer</p>
+                            <p class="rating-comment">
+                                Hành trình rất thú vị, tôi thích nhất là phần chèo thuyền trên sông. Dịch vụ rất tốt, đáng để trải nghiệm!
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 7 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://images.unsplash.com/photo-1589203609959-012d2d3bb043?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHVzZXJ8ZW58MHx8MHx8fDA%3D" alt="Sarah Davis">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">Sarah Davis</h3>
+                            <p class="rating-role">Writer</p>
+                            <p class="rating-comment">
+                                Tôi đã có một trải nghiệm tuyệt vời với tour này. Hướng dẫn viên rất am hiểu và thân thiện, tôi học được nhiều điều mới.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="rating-card">
+                        <div class="rating-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1663012811716-67a1db113cd1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHVzZXJ8ZW58MHx8MHx8fDA%3D" alt="David Wilson">
+                        </div>
+                        <div class="rating-content">
+                            <h3 class="rating-name">David Wilson</h3>
+                            <p class="rating-role">Artist</p>
+                            <p class="rating-comment">
+                                Tour được tổ chức rất tốt, tôi rất thích không khí yên bình của miền Tây. Chắc chắn sẽ giới thiệu cho bạn bè!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Nút điều hướng -->
+            <button class="prevRating" onclick="moveRating(-1)">❮</button>
+            <button class="nextRating" onclick="moveRating(1)">❯</button>
+        </section>
+ <!-- end rating -->
+
+ <!-- start about -->
+ <section id="about" class="about-section">
+    <div class="about-container">
+        <h2 class="about-title">Giới thiệu về chúng tôi</h2>
+        <p class="about-description">
+            Chúng tôi là công ty du lịch hàng đầu với <strong>3 năm kinh nghiệm</strong>, mang đến những hành trình đáng nhớ cho khách hàng. Chúng tôi tự hào kết nối với <strong>10 công ty trong và ngoài nước</strong>, phục vụ hơn <strong>1 triệu khách hàng</strong> và nhận được hơn <strong>800.000 đánh giá 5 sao</strong>.
+        </p>
+        <div class="about-stats">
+            <div class="stat-item">
+                <h3 class="stat-number">3</h3>
+                <p class="stat-label">Năm kinh nghiệm</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">10</h3>
+                <p class="stat-label">Đối tác trong và ngoài nước</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">1M+</h3>
+                <p class="stat-label">Khách hàng</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">800K+</h3>
+                <p class="stat-label">Đánh giá 5 sao</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- end about -->
+
+    <!-- start footer -->
+    <footer id="footer" class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="./assets/img/logo.png" alt="SaigonTourist Logo" class="logo-img">
+                    <span class="logo-text">VHU Travel</span>
+                </div>
+                <p class="footer-description">
+                    Lữ hành VHU Travel, thương hiệu lữ hành hàng đầu Việt Nam<br>
+                    Thương hiệu quốc gia
+                </p>
+                <div class="footer-awards">
+                </div>
+                <p class="footer-contact">
+                    Tổng đài: 1900 1808<br>
+                    Email: info@saigontourist.net
+                </p>
+            </div>
+    
+            <div class="footer-column">
+                <h3 class="footer-title">DỊCH VỤ</h3>
+                <ul class="footer-list">
+                    <li>Tour trong nước</li>
+                    <li>Tour nước ngoài</li>
+                    <li>Dịch vụ du lịch</li>
+                    <li>Vé máy bay</li>
+                    <li>Thuê xe</li>
+                    <li>Du học Saigontourist</li>
+                    <li>Visa làm việc nước ngoài</li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h3 class="footer-title">CHĂM SÓC KHÁCH HÀNG</h3>
+                <ul class="footer-list">
+                    <li>Đội khách hàng Hoa Mai Vàng</li>
+                    <li>Tại App Saigontourist</li>
+                    <li>Travel Voucher</li>
+                    <li>Bảo hiểm Du lịch</li>
+                    <li>Yêu cầu khách hàng</li>
+                    <li>Tra cứu thông tin Đơn</li>
+                    <li>Gửi yêu cầu khuyến mãi</li>
+                </ul>
+            </div>
+    
+            <div class="footer-column">
+                <h3 class="footer-title">LIÊN HỆ</h3>
+                <ul class="footer-list">
+                    <li>Liên hệ</li>
+                    <li>Chi nhánh</li>
+                    <li>Quy định bảo vệ</li>
+                    <li>Điều khoản chung</li>
+                    <li>Hướng dẫn mua tour online</li>
+                    <li>Quy định thanh toán</li>
+                    <li>Chính sách giao nhận</li>
+                    <li>Chính sách bảo mật</li>
+                    <li>Chính sách đổi trả</li>
+                    <li>Chính sách chất lượng</li>
+                    <li>Tuyển dụng</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- end footer -->
+</body>
+<script src="./javascript/script.js"></script>
+</html>

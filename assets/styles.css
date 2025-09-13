@@ -1,0 +1,762 @@
+/* main */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --nav-color: #fff;
+    --black-color: #000;
+}
+.main{
+    max-width: 1100px;
+    padding: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+.border-solid{
+    border-right: 1px solid #ccc;
+    margin: 0 10px;
+}
+.border-bottom{
+    border-bottom: 1px solid #ccc;
+    margin: 10px 0;
+}
+.background-white{
+    background-color: white !important;
+    color: black;
+}
+.mb {
+    margin-bottom: 10px;
+}
+.mb15{
+    margin-bottom: 15px;
+}
+/* end main */
+
+/* header */
+.header {
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff12;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.header-logo {
+    height: 100%;
+}
+
+img.header-logo__item {
+    height: 100%;
+}
+
+.header-nav {}
+
+ul.header_list {
+    display: flex;
+}
+
+.header-item {
+    list-style: none;
+    margin: 0 30px;
+    transition: transform 0.3s ease-in-out;
+
+}
+.header.background-white .header-link,
+.header.background-white .header-right_link {
+    color: black;
+}
+
+.header-item:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+@keyframes fadeUp {
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.009);
+    }
+    100%{
+        transform: scale(1.03);
+    }
+}
+
+a.header-link {
+    list-style: none;
+    text-decoration: none;
+    color: var(--black-color);
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+}
+
+ul.header-right_list {
+    list-style: none;
+    display: flex
+;
+}
+li.header-right_item:hover{
+    transform: scale(1.02);
+    transition: transform ease 1s;
+    will-change: transform;
+}
+a.header-right_link {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    color: white;
+}
+/* end header */
+
+/* banner */
+.banner {
+    position: relative;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+}
+
+.banner-wrapper {
+    display: flex;
+    transition: transform 1s ease-in-out; /* Trượt mượt mà với thời gian 1s */
+    height: 100%;
+}
+
+.banner-container {
+    flex: 0 0 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 150px;
+}
+
+/* Nút điều hướng */
+button.prevBanner,
+button.nextBanner {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 10px;
+}
+
+button.prevBanner {
+    left: 34px;
+    padding: 10px 24px;
+    border-radius: 50%;
+}
+
+button.nextBanner {
+    right: 34px;
+    padding: 10px 24px;
+    border-radius: 50%;
+}
+.banner-content.animate .banner-title,
+.banner-content.animate .banner-race,
+.banner-content.animate .banner-price,
+.banner-content.animate .banner-btn {
+    opacity: 0;
+    animation: textBanner 2.3s ease forwards;
+}
+.banner-title, .banner-race, .banner-price, .banner-btn{
+    color: white;
+    font-size: 35px;
+    margin: 8px 0;
+}
+@keyframes textBanner {
+    0%{
+        opacity: 0;
+        transform: translateY(-200%);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.banner-title{
+    margin-bottom: 16px;
+}
+.banner-price{
+    margin-bottom: 30px;
+}
+a.banner-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid;
+    border-radius: 24px;
+    font-size: 30px;
+}
+a.banner-btn:hover{
+    background-color: orangered;
+    transition: 0.25s ease-in-out;
+    opacity: 0.8;
+}
+/* end banner */
+
+.slideshow-container_month {
+    position: relative;
+    width: 100%;  /* Chiều rộng slideshow */
+    overflow: hidden;  /* Ẩn các phần tử bên ngoài container */
+    margin: auto;  /* Căn giữa slideshow */
+    margin-top: 50px;
+  }
+  h3.title_hotInMonth {
+    margin-bottom: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+  
+  /* Phần chứa các slide, sử dụng flexbox để sắp xếp các slide theo chiều ngang */
+  .slides_month {
+    display: flex;
+    transition: transform 0.5s ease;  /* Hiệu ứng chuyển động mượt mà khi di chuyển slide */
+    margin: 0 16px;
+  }
+  
+  /* Mỗi slide sẽ có chiều rộng bằng 25% để luôn hiển thị 4 slide */
+  .slide_month{
+    min-width: 33.33333%;  
+    text-align: center;
+    transition: transform 0.3s ease, opacity 0.3s ease;  /* Thêm hiệu ứng khi chuyển đổi */
+    padding: 0 8px;
+    transition: transform 1s ease ;
+    will-change: transform;
+  }
+  .slide_month:hover{
+        transform: scale(1.02);
+  }
+  
+  /* Các nút chuyển slide (trái, phải) */
+  button {
+    position: absolute;
+    top: 50%;
+    transform: translate(0px, -50%);
+    background-color: #ffffffbd;
+    color: black;
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 1;
+    border-radius: 50%;
+}
+  /* Vị trí của nút chuyển slide sang trái */
+  .prev {
+    left: 0;
+  }
+  
+  /* Vị trí của nút chuyển slide sang phải */
+  .next {
+    right: 0;
+  }
+  .slide_month-content {
+    height: 440px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.slide_month-name,
+.slide_month-price,
+.slide_month-btn{
+    transform: translateY(300px);
+    font-size: 22px;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.slide_month-btn {
+    display: inline-block;
+    margin-top: 5px;
+    text-decoration: none;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 16%;
+}
+.slide_month-btn:hover{
+    background-color: #ffa500d6;
+}
+.slide_month-name{
+    margin-bottom: 5px;
+}
+.slide_month-price{}
+.slide_month-btn{}
+
+/* END HOT LOCATION */
+
+
+
+/* rating */
+#rating-section {
+    padding: 50px 20px;
+    text-align: center;
+    position: relative; /* Để định vị nút điều hướng */
+}
+
+.rating-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.rating-container {
+    width: 100%;
+    max-width: 1320px; /* 4 card x (300px + 30px gap) = 1320px */
+    margin: 0 auto;
+    overflow: hidden; /* Ẩn các card không hiển thị */
+}
+
+.rating-wrapper {
+    display: flex;
+    transition: transform 0.5s ease; /* Hiệu ứng trượt mượt mà */
+}
+
+.rating-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 300px; /* Chiều rộng của mỗi card */
+    padding: 20px;
+    text-align: center;
+    flex-shrink: 0; /* Đảm bảo card không bị co lại */
+    margin-right: 30px; /* Khoảng cách giữa các card */
+}
+
+.rating-image img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.rating-name {
+    font-size: 25px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.rating-role {
+    font-size: 20px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.rating-comment {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.prevRating,
+.nextRating {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+}
+
+.prevRating {
+    left: 20px;
+}
+
+.nextRating {
+    right: 20px;
+}
+/* end body */
+
+/* start about */
+section#about {
+    margin-top: 60px;
+}
+.about-section {
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-title {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.about-description {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.about-description strong {
+    color: #333;
+    font-weight: bold;
+}
+
+.about-stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-item {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-size: 36px;
+    color: #ff9900; /* Màu cam nổi bật, bạn có thể thay đổi */
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.stat-label {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.4;
+}
+/* end about */
+
+/* start footer */
+.footer {
+    background-color: #1a2e5b; /* Màu nền xanh đậm giống trong hình */
+    color: #fff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.footer-awards {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.award-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-contact {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+}
+
+.footer-list li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.footer-list li:hover {
+    color: #ffcc00; /* Màu vàng khi hover */
+}
+
+/* start modal */
+#myModal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+#myModal.show {
+    opacity: 1;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    padding: 30px;
+    border-radius: 5px;
+    width: 600px;
+    transform: translateY(-50px);
+    transition: transform 0.3s ease-in-out;
+    background-image: url('./img/logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#myModal.show .modal-content {
+    transform: translateY(0);
+}
+
+.modal-content h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+#myModal.show .modal-content h2 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.modal-content label,
+.modal-content input,
+.modal-content .forgot-password,
+.modal-content .remember-me,
+.modal-content .login-btn,
+.modal-content .signup-link,
+.modal-content .social-login,
+.modal-content .social-icons {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+#myModal.show .modal-content label,
+#myModal.show .modal-content input,
+#myModal.show .modal-content .forgot-password,
+#myModal.show .modal-content .remember-me,
+#myModal.show .modal-content .login-btn,
+#myModal.show .modal-content .signup-link,
+#myModal.show .modal-content .social-login,
+#myModal.show .modal-content .social-icons {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Các quy tắc CSS khác */
+.password-input {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.modal-content label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.modal-content input[type="email"],
+.modal-content input[type="password"] {
+    width: calc(100% - 12px);
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.modal-content .forgot-password {
+    display: block;
+    text-align: right;
+    margin-bottom: 20px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.modal-content .remember-me {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-content .remember-me input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.modal-content .login-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.modal-content .signup-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.modal-content .signup-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.modal-content .social-login {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.modal-content .social-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.modal-content .social-icons a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-weight: bold;
+}
+
+.modal-content .social-icons a.google {
+    background-color: #dd4b39;
+}
+
+.modal-content .social-icons a.facebook {
+    background-color: #3b5998;
+}
+
+.modal-content .social-icons a.github {
+    background-color: #333;
+}
+/* Thêm CSS cho hình nền (bạn có thể tùy chỉnh) */
+/* end modal */
+/* open modal login */
+
+
+.silde-search {
+    /* text-align: center; */
+    transform: translate(0%, -99px);
+    display: flex
+;
+    align-items: center;
+    justify-content: center;
+}
+input.slide__input {
+    width: 55%;
+    font-size: 15px;
+    padding: 16px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 0 10px grey;
+    outline: none;
+}
+.slide-icon {
+    transform: translate(-40px, 3px);
+    cursor: pointer;
+    padding: 4px;
+}
+i.slide-icon__item.ti-search {
+    font-size: 19px;
+}

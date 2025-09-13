@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xác Nhận Thanh Toán Tour Du Lịch</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 1.8em;
+            color: #2c3e50;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section h2 {
+            font-size: 1.2em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #f4f4f4;
+            align-items: center;
+        }
+
+        .info-row label {
+            color: #666;
+            font-size: 0.9em;
+            width: 30%;
+        }
+
+        .info-row input, .info-row select {
+            width: 70%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+
+        .total {
+            font-size: 1.1em;
+            color: #e74c3c;
+            text-align: right;
+            margin-top: 10px;
+        }
+
+        .payment-method {
+            margin-top: 20px;
+        }
+
+        .payment-method select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            margin-top: 10px;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #2980b9;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Thanh Toán Tour Du Lịch</h1>
+            <p>Vui lòng nhập thông tin để xác nhận thanh toán</p>
+        </div>
+
+        <form>
+            <div class="section">
+                <h2>Thông Tin Khách Hàng</h2>
+                <div class="info-row">
+                    <label>Họ và tên</label>
+                    <input type="text" placeholder="VD: Đương Nguyễn Phú Cường" required>
+                </div>
+                <div class="info-row">
+                    <label>Địa chỉ</label>
+                    <input type="text" placeholder="VD: 123 Đường Việt Nam, Quận 1, TP.HCM" required>
+                </div>
+                <div class="info-row">
+                    <label>Điện thoại</label>
+                    <input type="tel" placeholder="VD: 0915.158823" required>
+                </div>
+                <div class="info-row">
+                    <label>Email</label>
+                    <input type="email" placeholder="VD: cuongdn@gmail.com" required>
+                </div>
+                <div class="info-row">
+                    <label>Mã đặt tour</label>
+                    <input type="text" placeholder="VD: CMND7895" required>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Chi Tiết Tour Du Lịch</h2>
+                <div class="info-row">
+                    <label>Tour</label>
+                    <input type="text" placeholder="VD: Du lịch Đà Lạt 3N2Đ" required>
+                </div>
+                <div class="info-row">
+                    <label>Ngày khởi hành</label>
+                    <input type="date" required>
+                </div>
+                <div class="info-row">
+                    <label>Số người</label>
+                    <input type="text" placeholder="VD: 2 người lớn, 1 trẻ em" required>
+                </div>
+                <div class="info-row">
+                    <label>Tổng chi phí</label>
+                    <input type="text" placeholder="" required>
+                </div>
+
+            </div>
+
+            <div class="section payment-method">
+                <h2>Hình Thức Thanh Toán</h2>
+                <select required>
+                    <option value="" disabled selected>Chọn phương thức</option>
+                    <option value="chuyen-khoan">Chuyển khoản</option>
+                    <option value="the-tin-dung">Thẻ tín dụng</option>
+                    <option value="thanh-toan-khi-nhan-tour">Thanh toán khi nhận tour</option>
+                </select>
+            </div>
+
+            <a href="index.html" onclick="alert('Thanh toán thành công , chúc bạn có chuyến du lịch vui vẻ')" type="submit" class="submit-btn">Xác Nhận Thanh Toán</a>
+        </form>
+
+        <div class="footer">
+            <p>Bạn đã đặt tour lúc 10:06, Thứ Tư, 04/04/2025</p>
+        </div>
+    </div>
+</body>
+</html>
